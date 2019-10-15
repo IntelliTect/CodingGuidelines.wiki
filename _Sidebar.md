@@ -4,7 +4,7 @@
   <summary>INTL00XX - Naming</summary>
 
   &nbsp;&nbsp;&nbsp;&nbsp;[INTL0001](00XX.Naming#intl0001---fields-_pascalcase)  
-  &nbsp;&nbsp;&nbsp;&nbsp;[INTL0002](00XX.Naming#intl0002---properties-_pascalcase)
+  &nbsp;&nbsp;&nbsp;&nbsp;[INTL0002](00XX.Naming#intl0002---properties-pascalcase)  
 </details>
 
 <details>
@@ -16,7 +16,7 @@
 <details>
   <summary>INTL02XX - Reliability</summary>
 
-  &nbsp;&nbsp;&nbsp;&nbsp;[INTL0201](02XX.Reliability#o2xx-block---reliability) 
+  &nbsp;&nbsp;&nbsp;&nbsp;[INTL0201](02XX.Reliability#intl0201---async-void) 
 </details>
 
 <details>
